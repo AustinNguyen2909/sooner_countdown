@@ -1,0 +1,13 @@
+targets:
+  $default:
+    builders:
+      json_serializable:
+        options:
+          # The widget payload (technical-design.md §9.2) and the Supabase
+          # columns (§4.1) are both snake_case. Matching them here keeps the
+          # cross-language contracts literal rather than hand-mapped.
+          field_rename: snake
+          # Nested objects must serialise to maps, not to Dart instances — the
+          # payload is read by Swift and Kotlin, which cannot call toJson().
+          explicit_to_json: true
+          include_if_null: false

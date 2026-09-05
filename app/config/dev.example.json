@@ -1,0 +1,10 @@
+{
+  "FLAVOUR": "dev",
+  "SUPABASE_URL": "",
+  "SUPABASE_ANON_KEY": "",
+  "REVENUECAT_KEY_IOS": "",
+  "REVENUECAT_KEY_ANDROID": "",
+  "SENTRY_DSN": "",
+  "SHARE_BASE_URL": "https://sooner.app",
+  "APP_GROUP_ID": "group.app.sooner"
+}

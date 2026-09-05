@@ -1,0 +1,26 @@
+{
+  "@@locale": "en",
+  "appTitle": "Sooner",
+  "eventListTitle": "Countdowns",
+  "eventListPastSection": "Past",
+  "eventListEmpty": "Nothing to look forward to yet.\nAdd your first countdown.",
+  "countdownToday": "Today",
+  "countdownDaysLeft": "{count, plural, =0{Today} one{# day left} other{# days left}}",
+  "@countdownDaysLeft": {
+    "description": "Days remaining. Never build this by concatenating a number and a word — it breaks in every inflected language (technical-design.md §17).",
+    "placeholders": { "count": { "type": "int" } }
+  },
+  "countdownDaysAgo": "{count, plural, one{# day ago} other{# days ago}}",
+  "@countdownDaysAgo": {
+    "placeholders": { "count": { "type": "int" } }
+  },
+  "countdownWorkingDaysLeft": "{count, plural, one{# working day left} other{# working days left}}",
+  "@countdownWorkingDaysLeft": {
+    "description": "Says 'working days', not 'business days' — v1 does not subtract public holidays (§7.4).",
+    "placeholders": { "count": { "type": "int" } }
+  },
+  "countdownMonthsDays": "{months, plural, one{# month} other{# months}} {days, plural, one{# day} other{# days}}",
+  "@countdownMonthsDays": {
+    "placeholders": { "months": { "type": "int" }, "days": { "type": "int" } }
+  }
+}
