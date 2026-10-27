@@ -1,6 +1,6 @@
 # [BE_005] Thin API service
 
-**Tags:** `backend` · **Release:** 1.0 · **Status:** 1 passing · 0 active · 0 blocked · 4 not_started
+**Tags:** `backend` · **Release:** 1.0 · **Status:** 1 passing · 0 active · 0 testing · 0 blocked · 4 not_started
 **Requirements:** FR-MON-06, NFR-08 (`docs/requirements.md`)
 **Design:** `backend-design.md` §8.1–8.2, §14.1, §14.3, §15–17
 **Depends on:** [BE_002-database](../BE_002-database/README.md)

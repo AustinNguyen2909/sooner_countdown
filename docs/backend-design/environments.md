@@ -6,7 +6,7 @@
 
 | Environment | Purpose |
 |---|---|
-| `dev` | Local. Supabase CLI stack in Docker |
+| `dev` | Hosted project `sooner-countdown-dev`; no local stack (`docs/DECISIONS.md` #7) |
 | `staging` | Hosted. Sandbox billing, TestFlight and Play internal builds point here |
 | `prod` | Live |
 

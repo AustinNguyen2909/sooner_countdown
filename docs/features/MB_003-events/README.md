@@ -1,6 +1,6 @@
 # [MB_003] Event management
 
-**Tags:** `mobile` · **Release:** 1.0 · **Status:** 1 passing · 0 active · 0 blocked · 7 not_started
+**Tags:** `mobile` · **Release:** 1.0 · **Status:** 1 passing · 0 active · 0 testing · 0 blocked · 7 not_started
 **Requirements:** FR-EV-01 … FR-EV-13 (`docs/requirements.md`)
 **Design:** `technical-design.md` §4, §5 · `app/lib/features/events/`
 **Depends on:** [MB_002-countdown-time](../MB_002-countdown-time/README.md)

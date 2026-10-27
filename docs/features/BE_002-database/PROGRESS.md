@@ -16,5 +16,5 @@
 - `emoji` single-grapheme rule cannot be expressed in SQL; it stays a client rule
 
 ## Next steps
-- Run `supabase db reset` locally and fix migrations in place (they have never shipped)
+- Run `supabase db push` against the dev project and fix migrations in place until they first reach a hosted project
 - Write the RLS test suite before any client points at a hosted project

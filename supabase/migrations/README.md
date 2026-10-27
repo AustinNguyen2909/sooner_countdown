@@ -5,12 +5,11 @@ Requirements: [`../../docs/requirements.md`](../../docs/requirements.md)
 
 ## Status
 
-**These migrations have not been executed.** No Postgres instance or Docker daemon was available in the authoring environment, so they have had a static review only. Run against a local stack before trusting them:
+**Applied once, to a local stack** (2026-10-27, CLI 2.122.0, Postgres 17): all ten ran without error. Applied to the hosted dev project `sooner-countdown-dev` the same day, also without error. There is no local stack any more (`docs/DECISIONS.md` #7); apply them to the linked dev project, with `pg_cron` enabled first (see Prerequisites):
 
 ```bash
-supabase start
-supabase db reset          # applies every migration from scratch
-supabase db lint           # catches search_path and RLS issues
+supabase db push --linked  # applies migrations the project lacks
+supabase db lint --linked  # catches search_path and RLS issues
 ```
 
 ## Order

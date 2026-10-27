@@ -1,6 +1,6 @@
 # [WEB_002] Public share page and link hosting
 
-**Tags:** `web (Next.js)` · **Release:** 1.0 · **Status:** 0 passing · 0 active · 0 blocked · 3 not_started
+**Tags:** `web (Next.js)` · **Release:** 1.0 · **Status:** 0 passing · 0 active · 0 testing · 0 blocked · 3 not_started
 **Requirements:** FR-SHR-03, FR-SHR-04 (`docs/requirements.md`)
 **Design:** `technical-design.md` §12.1–12.2 · `backend-design.md` §10.1
 **Depends on:** [BE_007-sharing](../BE_007-sharing/README.md)

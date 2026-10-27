@@ -33,7 +33,7 @@ Read the one that matches your task before you start it.
 | File | Read when |
 |---|---|
 | [`project-status.md`](docs/dev/project-status.md) | Orienting: repo layout, backend direction, what is unimplemented |
-| [`commands.md`](docs/dev/commands.md) | Building, running, testing, linting (Flutter and the local Supabase stack) |
+| [`commands.md`](docs/dev/commands.md) | Building, running, testing, linting (Flutter and the hosted dev Supabase project) |
 | [`architecture.md`](docs/dev/architecture.md) | Adding code: `lib/` layout, and which skill advice to ignore |
 | [`known-constraints.md`](docs/dev/known-constraints.md) | Touching dependencies, Android build, JSON casing, join codes |
 | [`rules.md`](docs/dev/rules.md) | Always. It is imported below |

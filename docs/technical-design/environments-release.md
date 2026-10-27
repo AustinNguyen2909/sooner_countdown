@@ -6,7 +6,7 @@
 
 | Environment | Supabase | API | Purpose |
 |---|---|---|---|
-| `dev` | Local Supabase CLI | Local API service | Day-to-day development |
+| `dev` | Hosted `sooner-countdown-dev` project (no local stack, `DECISIONS.md` #7) | Local API service | Day-to-day development |
 | `staging` | Hosted project | Hosted | TestFlight / Play internal, sandbox RevenueCat |
 | `prod` | Hosted project | Hosted | Live |
 
@@ -18,7 +18,7 @@ GitHub Actions:
 
 - **On PR:** analyze, format check, unit + widget tests, build both platforms
 - **On merge to `main`:** build, sign via Fastlane match, upload to TestFlight and Play internal track
-- **Supabase migrations:** applied via `supabase db push` in a gated job requiring manual approval for prod. Note they have **never been executed** against a live Postgres — see `supabase/migrations/README.md`; expect to fix things on the first `db reset`
+- **Supabase migrations:** applied via `supabase db push` in a gated job requiring manual approval for prod. They have applied cleanly to a local stack and to the hosted dev project, not yet to staging or prod — see `supabase/migrations/README.md`
 - **Admin console:** Vercel preview per PR, production on merge
 
 ### 18.2 Native module builds

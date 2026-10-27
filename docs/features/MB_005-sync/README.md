@@ -1,6 +1,6 @@
 # [MB_005] Client sync
 
-**Tags:** `mobile` · **Release:** 1.0 · **Status:** 2 passing · 0 active · 0 blocked · 7 not_started
+**Tags:** `mobile` · **Release:** 1.0 · **Status:** 2 passing · 0 active · 0 testing · 0 blocked · 7 not_started
 **Requirements:** FR-SYN-01, FR-SYN-03, FR-SYN-06, FR-SYN-07, FR-SYN-08, FR-SET-05 (`docs/requirements.md`)
 **Design:** `technical-design.md` §6 · `app/lib/core/sync/` · `event_remote_service.dart`
 **Depends on:** [BE_003-sync](../BE_003-sync/README.md)

@@ -1,6 +1,6 @@
 # [WEB_001] Web initialization
 
-**Tags:** `web (Next.js)` · **Release:** 1.0 · **Status:** 0 passing · 0 active · 0 blocked · 5 not_started
+**Tags:** `web (Next.js)` · **Release:** 1.0 · **Status:** 0 passing · 0 active · 0 testing · 0 blocked · 5 not_started
 **Requirements:** — (enables every web feature)
 **Design:** `technical-design.md` §2.1, §12.2, §15
 **Depends on:** [BE_001-init](../BE_001-init/README.md)

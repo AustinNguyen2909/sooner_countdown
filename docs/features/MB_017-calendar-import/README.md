@@ -1,6 +1,6 @@
 # [MB_017] Calendar auto-import
 
-**Tags:** `mobile` · **Release:** 1.1 · **Status:** 0 passing · 0 active · 0 blocked · 3 not_started
+**Tags:** `mobile` · **Release:** 1.1 · **Status:** 0 passing · 0 active · 0 testing · 0 blocked · 3 not_started
 **Requirements:** FR-CAL-01 … FR-CAL-09 (`docs/requirements.md`)
 **Design:** `technical-design.md` §22 · `…090700_calendar_import.sql`
 **Depends on:** [MB_003-events](../MB_003-events/README.md), [MB_012-organisation](../MB_012-organisation/README.md)

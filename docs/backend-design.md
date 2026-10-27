@@ -102,7 +102,7 @@ every `§` reference to `backend-design.md` in code and other docs resolves thro
 | §19 | **Project Initialization** | [`features/BE_005-api-service/backend-design.md`](features/BE_005-api-service/backend-design.md) |
 | §19.1 | Scaffold | [`features/BE_005-api-service/backend-design.md`](features/BE_005-api-service/backend-design.md) |
 | §19.2 | Order of work | [`features/BE_005-api-service/backend-design.md`](features/BE_005-api-service/backend-design.md) |
-| §19.3 | Local stack | [`features/BE_005-api-service/backend-design.md`](features/BE_005-api-service/backend-design.md) |
+| §19.3 | Development project | [`features/BE_005-api-service/backend-design.md`](features/BE_005-api-service/backend-design.md) |
 | §19.4 | Definition of done for initialization | [`features/BE_005-api-service/backend-design.md`](features/BE_005-api-service/backend-design.md) |
 | §20 | **Client-Side Work This Requires** | [`features/MB_005-sync/backend-design.md`](features/MB_005-sync/backend-design.md) |
 | §21 | **Open Questions** | [`backend-design/open-questions.md`](backend-design/open-questions.md) |

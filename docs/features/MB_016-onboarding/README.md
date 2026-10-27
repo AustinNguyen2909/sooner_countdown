@@ -1,6 +1,6 @@
 # [MB_016] Onboarding and templates
 
-**Tags:** `mobile` · **Release:** 1.0 · **Status:** 0 passing · 0 active · 0 blocked · 4 not_started
+**Tags:** `mobile` · **Release:** 1.0 · **Status:** 0 passing · 0 active · 0 testing · 0 blocked · 4 not_started
 **Requirements:** FR-ONB-01 … FR-ONB-06 (`docs/requirements.md`)
 **Design:** `business-analysis.md` §5.1
 **Depends on:** [MB_003-events](../MB_003-events/README.md), [MB_014-localisation](../MB_014-localisation/README.md)

@@ -1,6 +1,6 @@
 # [MB_015] Advertising (free tier)
 
-**Tags:** `mobile` · **Release:** 1.0 · **Status:** 1 passing · 0 active · 0 blocked · 4 not_started
+**Tags:** `mobile` · **Release:** 1.0 · **Status:** 1 passing · 0 active · 0 testing · 0 blocked · 4 not_started
 **Requirements:** FR-MON-10 … FR-MON-16 (`docs/requirements.md`)
 **Design:** `technical-design.md` §13.2 · `app/lib/core/ads/`
 **Depends on:** [MB_007-paywall](../MB_007-paywall/README.md)

@@ -1,6 +1,6 @@
 # [MB_006] Feedback, doctor and review prompt
 
-**Tags:** `mobile` · **Release:** 1.0 · **Status:** 0 passing · 0 active · 0 blocked · 7 not_started
+**Tags:** `mobile` · **Release:** 1.0 · **Status:** 0 passing · 0 active · 0 testing · 0 blocked · 7 not_started
 **Requirements:** FR-FBK-01 … FR-FBK-14 (`docs/requirements.md`)
 **Design:** `technical-design.md` §14 · `app/lib/features/feedback/`
 **Depends on:** [BE_004-feedback](../BE_004-feedback/README.md)

@@ -24,15 +24,22 @@ deliberate — a clear error beats a mystery at the first network call.
 
 ### Database (repository root)
 
+There is no local stack (`docs/DECISIONS.md` #7). Every command runs against
+the hosted dev project the CLI is linked to. Always pass `--linked`: the CLI's
+next major version makes `db push` target a local database by default.
+
 ```bash
-supabase start                     # local stack in Docker
-supabase db reset                  # applies every migration from scratch
-supabase db lint                   # catches search_path and RLS issues
-supabase test db                   # RLS suite (pgTAP) — not written yet
+supabase login                                 # once per machine
+supabase link --project-ref akugjrirodvnxzlpxcui   # sooner-countdown-dev; once per clone
+supabase db push --linked                      # applies migrations the project lacks
+supabase migration list --linked               # local vs remote versions
+supabase db lint --linked                      # catches search_path and RLS issues
+supabase test db --linked                      # RLS suite (pgTAP) — not written yet
 ```
 
-The migrations have never been executed; expect the first `db reset` to fail
-(`supabase/migrations/README.md`).
+Migrations are not re-runnable from scratch on a hosted project. Fix a broken
+migration with a new one, or reset the **dev** project from the dashboard —
+never `db reset --linked` against staging or prod.
 
 ### API service
 

@@ -1,6 +1,6 @@
 # [MB_010] Home screen widgets and Wear OS tile
 
-**Tags:** `mobile` · **Release:** 1.0 · **Status:** 1 passing · 0 active · 0 blocked · 5 not_started
+**Tags:** `mobile` · **Release:** 1.0 · **Status:** 1 passing · 0 active · 0 testing · 0 blocked · 5 not_started
 **Requirements:** FR-WID-01 … FR-WID-13, FR-LOC-05, NFR-05 (`docs/requirements.md`)
 **Design:** `technical-design.md` §9, §18.2 · `app/lib/core/bridge/`
 **Depends on:** [MB_003-events](../MB_003-events/README.md)

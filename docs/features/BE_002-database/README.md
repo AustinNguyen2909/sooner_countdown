@@ -1,6 +1,6 @@
 # [BE_002] Schema, RLS and database jobs
 
-**Tags:** `backend` · **Release:** 1.0 · **Status:** 0 passing · 0 active · 2 blocked · 6 not_started
+**Tags:** `backend` · **Release:** 1.0 · **Status:** 0 passing · 0 active · 0 testing · 2 blocked · 6 not_started
 **Requirements:** FR-MON-06, FR-SYN-07, NFR-08 (`docs/requirements.md`)
 **Design:** `backend-design.md` §5, §8.4, §13 · `technical-design.md` §11.2 · `supabase/migrations/README.md`
 **Depends on:** [BE_001-init](../BE_001-init/README.md)

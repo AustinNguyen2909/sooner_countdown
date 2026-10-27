@@ -1,6 +1,6 @@
 # [BE_009] Account deletion and data export
 
-**Tags:** `backend` · **Release:** 1.0 · **Status:** 0 passing · 0 active · 0 blocked · 4 not_started
+**Tags:** `backend` · **Release:** 1.0 · **Status:** 0 passing · 0 active · 0 testing · 0 blocked · 4 not_started
 **Requirements:** FR-SYN-09, FR-SYN-10, FR-SET-08, NFR-08 (`docs/requirements.md`)
 **Design:** `technical-design.md` §16 · `backend-design.md` §15
 **Depends on:** [BE_005-api-service](../BE_005-api-service/README.md)

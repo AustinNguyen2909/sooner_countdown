@@ -1,6 +1,6 @@
 # [BE_003] Sync on Postgres
 
-**Tags:** `backend` · **Release:** 1.0 · **Status:** 0 passing · 0 active · 2 blocked · 5 not_started
+**Tags:** `backend` · **Release:** 1.0 · **Status:** 0 passing · 0 active · 0 testing · 2 blocked · 5 not_started
 **Requirements:** FR-SYN-03, FR-SYN-06, FR-SYN-07, NFR-07 (`docs/requirements.md`)
 **Design:** `technical-design.md` §6.3–6.4 · `backend-design.md` §6.3.1, §7 (merge rules still apply)
 **Depends on:** [BE_002-database](../BE_002-database/README.md)

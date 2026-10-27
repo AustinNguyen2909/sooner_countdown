@@ -1,6 +1,6 @@
 # [MB_004] Notifications and reminders
 
-**Tags:** `mobile` · **Release:** 1.0 · **Status:** 1 passing · 0 active · 1 blocked · 3 not_started
+**Tags:** `mobile` · **Release:** 1.0 · **Status:** 1 passing · 0 active · 0 testing · 1 blocked · 3 not_started
 **Requirements:** FR-NOT-01 … FR-NOT-08, FR-SET-04 (`docs/requirements.md`)
 **Design:** `technical-design.md` §8 · `app/lib/core/notifications/`
 **Depends on:** [MB_002-countdown-time](../MB_002-countdown-time/README.md)

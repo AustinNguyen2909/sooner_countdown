@@ -1,6 +1,6 @@
 # [BE_007] Share create and join
 
-**Tags:** `backend` · **Release:** 1.0 · **Status:** 0 passing · 0 active · 0 blocked · 7 not_started
+**Tags:** `backend` · **Release:** 1.0 · **Status:** 0 passing · 0 active · 0 testing · 0 blocked · 7 not_started
 **Requirements:** FR-SHR-01, FR-SHR-02, FR-SHR-05, FR-SHR-07 (`docs/requirements.md`)
 **Design:** `backend-design.md` §10, §14.5 · `technical-design.md` §12
 **Depends on:** [BE_005-api-service](../BE_005-api-service/README.md), [BE_002-database](../BE_002-database/README.md)

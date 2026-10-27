@@ -1,6 +1,6 @@
 # [MB_007] Paywall and entitlement
 
-**Tags:** `mobile` · **Release:** 1.0 · **Status:** 0 passing · 0 active · 1 blocked · 3 not_started
+**Tags:** `mobile` · **Release:** 1.0 · **Status:** 0 passing · 0 active · 0 testing · 1 blocked · 3 not_started
 **Requirements:** FR-MON-01 … FR-MON-09, FR-SET-06 (`docs/requirements.md`)
 **Design:** `technical-design.md` §13.1 · `app/lib/features/paywall/`
 **Depends on:** [BE_006-billing](../BE_006-billing/README.md)

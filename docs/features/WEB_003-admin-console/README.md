@@ -1,6 +1,6 @@
 # [WEB_003] Admin console
 
-**Tags:** `web (Next.js)` · **Release:** 1.0 · **Status:** 0 passing · 0 active · 0 blocked · 5 not_started
+**Tags:** `web (Next.js)` · **Release:** 1.0 · **Status:** 0 passing · 0 active · 0 testing · 0 blocked · 5 not_started
 **Requirements:** FR-ADM-01 … FR-ADM-10 (`docs/requirements.md`)
 **Design:** `technical-design.md` §15 · `backend-design.md` §21 #5
 **Depends on:** [BE_002-database](../BE_002-database/README.md), [BE_004-feedback](../BE_004-feedback/README.md)

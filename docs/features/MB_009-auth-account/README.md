@@ -1,6 +1,6 @@
 # [MB_009] Sign-in, account and data rights
 
-**Tags:** `mobile` · **Release:** 1.0 · **Status:** 0 passing · 0 active · 0 blocked · 4 not_started
+**Tags:** `mobile` · **Release:** 1.0 · **Status:** 0 passing · 0 active · 0 testing · 0 blocked · 4 not_started
 **Requirements:** FR-SYN-02, FR-SYN-04, FR-SYN-05, FR-SYN-09, FR-SYN-10, FR-SET-08 (`docs/requirements.md`)
 **Design:** `technical-design.md` §11.1, §16 · `app/lib/app/bootstrap.dart`
 **Depends on:** [BE_009-account-data](../BE_009-account-data/README.md)

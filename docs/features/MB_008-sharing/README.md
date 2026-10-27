@@ -1,6 +1,6 @@
 # [MB_008] Shared countdowns
 
-**Tags:** `mobile` · **Release:** 1.0 · **Status:** 1 passing · 0 active · 1 blocked · 5 not_started
+**Tags:** `mobile` · **Release:** 1.0 · **Status:** 1 passing · 0 active · 0 testing · 1 blocked · 5 not_started
 **Requirements:** FR-SHR-01 … FR-SHR-10 (`docs/requirements.md`)
 **Design:** `technical-design.md` §12 · `app/lib/features/sharing/`
 **Depends on:** [BE_007-sharing](../BE_007-sharing/README.md), [BE_008-push](../BE_008-push/README.md), [WEB_002-share-page](../WEB_002-share-page/README.md)

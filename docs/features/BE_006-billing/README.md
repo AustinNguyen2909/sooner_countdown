@@ -1,6 +1,6 @@
 # [BE_006] RevenueCat webhook
 
-**Tags:** `backend` · **Release:** 1.0 · **Status:** 0 passing · 0 active · 0 blocked · 6 not_started
+**Tags:** `backend` · **Release:** 1.0 · **Status:** 0 passing · 0 active · 0 testing · 0 blocked · 6 not_started
 **Requirements:** FR-MON-01, FR-MON-02, FR-MON-05, FR-MON-06, FR-MON-09 (`docs/requirements.md`)
 **Design:** `backend-design.md` §9 · `technical-design.md` §13.1
 **Depends on:** [BE_005-api-service](../BE_005-api-service/README.md), [BE_002-database](../BE_002-database/README.md)

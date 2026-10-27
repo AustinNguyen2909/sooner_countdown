@@ -1,6 +1,6 @@
 # [MB_002] Countdown and time semantics
 
-**Tags:** `mobile` · **Release:** 1.0 · **Status:** 1 passing · 0 active · 0 blocked · 3 not_started
+**Tags:** `mobile` · **Release:** 1.0 · **Status:** 1 passing · 0 active · 0 testing · 0 blocked · 3 not_started
 **Requirements:** FR-CD-01 … FR-CD-07, NFR-03, NFR-11 (`docs/requirements.md`)
 **Design:** `technical-design.md` §3.3, §7 · `app/lib/core/time/`
 **Depends on:** [MB_001-init](../MB_001-init/README.md)

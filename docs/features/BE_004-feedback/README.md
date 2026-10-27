@@ -1,6 +1,6 @@
 # [BE_004] Feedback ingest
 
-**Tags:** `backend` · **Release:** 1.0 · **Status:** 0 passing · 0 active · 2 blocked · 3 not_started
+**Tags:** `backend` · **Release:** 1.0 · **Status:** 0 passing · 0 active · 0 testing · 2 blocked · 3 not_started
 **Requirements:** FR-FBK-04, FR-FBK-06, FR-FBK-07, FR-FBK-08, FR-FBK-12 (`docs/requirements.md`)
 **Design:** `backend-design.md` §11 · `technical-design.md` §14.2, §11.4
 **Depends on:** [BE_002-database](../BE_002-database/README.md)

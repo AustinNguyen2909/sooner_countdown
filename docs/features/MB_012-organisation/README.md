@@ -1,6 +1,6 @@
 # [MB_012] Tags, filter, sort and search
 
-**Tags:** `mobile` · **Release:** 1.0 · **Status:** 0 passing · 0 active · 0 blocked · 4 not_started
+**Tags:** `mobile` · **Release:** 1.0 · **Status:** 0 passing · 0 active · 0 testing · 0 blocked · 4 not_started
 **Requirements:** FR-ORG-01 … FR-ORG-07 (`docs/requirements.md`)
 **Design:** `technical-design.md` §4.2, §5.1
 **Depends on:** [MB_003-events](../MB_003-events/README.md)

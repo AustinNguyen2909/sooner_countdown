@@ -203,10 +203,10 @@ API endpoints validate their own request bodies with one schema per payload
 ### 19.1 Scaffold
 
 ```bash
-# From the repository root
-supabase start
-supabase db reset          # applies every migration from scratch
-supabase db lint           # catches search_path and RLS issues
+# From the repository root; no local stack (docs/DECISIONS.md #7)
+supabase link --project-ref <dev-ref>
+supabase db push --linked  # applies migrations the dev project lacks
+supabase db lint --linked  # catches search_path and RLS issues
 ```
 
 The API service is scaffolded once the language is chosen (§3). For TypeScript:
@@ -219,8 +219,9 @@ NestJS with the Fastify adapter, `zod`, `kysely` + `pg`, `jose`,
 Each stage is independently demonstrable and checkable before the next depends
 on it.
 
-1. **Database comes up.** `supabase db reset` and `db lint` are clean. The
-   migrations have never run; expect to fix things, and fix them in place.
+1. **Database comes up.** `supabase db push --linked` and `db lint --linked` are clean
+   on the dev project. Fix a broken migration in place only until it first
+   reaches a hosted project; after that, with a new migration.
 2. **RLS suite.** Write it before anything points a real client at a hosted
    project. This is the authorization layer now.
 3. **Schema changes for the hybrid:** drop the id defaults, add the §14.6
@@ -242,26 +243,29 @@ on it.
 Do not reorder 2 after 4. Sync is where an authorization mistake is most
 expensive.
 
-### 19.3 Local stack
+### 19.3 Development project
+
+There is no local stack (`docs/DECISIONS.md` #7); development uses a hosted
+`dev` project.
 
 ```bash
-supabase start
-supabase db reset
-supabase test db           # runs the RLS suite (pgTAP)
+supabase link --project-ref <dev-ref>
+supabase db push --linked
+supabase test db --linked  # runs the RLS suite (pgTAP)
 ```
 
-The Flutter client points at the local stack through `app/config/dev.json`.
+The Flutter client points at the dev project through `app/config/dev.json`.
 
 ### 19.4 Definition of done for initialization
 
-- [ ] `supabase db reset` applies cleanly and `db lint` is quiet
+- [ ] `supabase db push --linked` applies cleanly to the dev project and `db lint --linked` is quiet
 - [ ] RLS suite passes in CI
 - [ ] A free user's event upsert is refused; a premium user's succeeds
 - [ ] User B cannot read user A's events through PostgREST
 - [ ] A convergence test passes: two offline edits, both survive
 - [ ] The page-boundary pull test passes
 - [ ] All four `pg_cron` jobs succeed in `cron.job_run_details` after a day
-- [ ] The API service boots against the local stack, refuses to boot with a
+- [ ] The API service boots against the dev project, refuses to boot with a
       variable missing, and `/health/ready` reports the database reachable
 - [ ] A request to the API with no token is 401
 - [ ] Exactly one Database Webhook exists on `events`, pointing at the service

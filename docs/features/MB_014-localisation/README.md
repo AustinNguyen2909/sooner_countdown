@@ -1,6 +1,6 @@
 # [MB_014] Localisation and accessibility
 
-**Tags:** `mobile` · **Release:** 1.0 · **Status:** 0 passing · 0 active · 0 blocked · 4 not_started
+**Tags:** `mobile` · **Release:** 1.0 · **Status:** 0 passing · 0 active · 0 testing · 0 blocked · 4 not_started
 **Requirements:** FR-LOC-01 … FR-LOC-09, NFR-09, NFR-10 (`docs/requirements.md`)
 **Design:** `technical-design.md` §17
 **Depends on:** [MB_001-init](../MB_001-init/README.md)

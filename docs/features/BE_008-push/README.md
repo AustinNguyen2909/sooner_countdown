@@ -1,6 +1,6 @@
 # [BE_008] Push fan-out
 
-**Tags:** `backend` · **Release:** 1.0 · **Status:** 0 passing · 0 active · 1 blocked · 5 not_started
+**Tags:** `backend` · **Release:** 1.0 · **Status:** 0 passing · 0 active · 0 testing · 1 blocked · 5 not_started
 **Requirements:** FR-SHR-09 (`docs/requirements.md`)
 **Design:** `backend-design.md` §12 · `technical-design.md` §6.6
 **Depends on:** [BE_005-api-service](../BE_005-api-service/README.md), [BE_002-database](../BE_002-database/README.md)
