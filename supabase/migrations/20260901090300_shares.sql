@@ -64,8 +64,8 @@ create policy share_members_select on public.share_members
   );
 
 -- Members may only ever modify their own row - their display name and their
--- reaction. Joining itself goes through the join-share Edge Function so it can
--- be rate limited (§12.3); there is no INSERT policy here.
+-- reaction. Joining itself goes through the API's POST /v1/shares/join so it can
+-- be rate limited (backend-design.md §10.2.2); there is no INSERT policy here.
 create policy share_members_update_own on public.share_members
   for update using (user_id = (select auth.uid()))
               with check (user_id = (select auth.uid()));

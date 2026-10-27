@@ -12,5 +12,5 @@ flutter build --dart-define-from-file=config/prod.json
 `staging.json` and `prod.json` are gitignored — populate them locally, and in CI
 from repository secrets.
 
-These are publishable keys only. Service-role keys exist solely in Edge
-Functions and Vercel server env (§16).
+These are publishable keys only. Service-role keys exist solely in the API
+service's environment and the admin console's server env (§16).

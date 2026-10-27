@@ -39,6 +39,16 @@
                 <category android:name="android.intent.category.LAUNCHER"/>
             </intent-filter>
         </activity>
+        <!-- AdMob application ID. The Google Mobile Ads SDK throws from
+             MobileAds.initialize (and from the UMP consent flow that precedes
+             it, §13.2) when this meta-data is missing, which crashes the app on
+             launch exactly as the absent GADApplicationIdentifier does on iOS.
+             This is Google's published *test* app ID; swap in the real one
+             before release.
+             https://developers.google.com/admob/android/test-ads -->
+        <meta-data
+            android:name="com.google.android.gms.ads.APPLICATION_ID"
+            android:value="ca-app-pub-3940256099942544~3347511713" />
         <!-- Don't delete the meta-data below.
              This is used by the Flutter tool to generate GeneratedPluginRegistrant.java -->
         <meta-data

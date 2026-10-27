@@ -95,5 +95,9 @@ Two smaller seams, both requiring credentials we do not have yet:
   wake handler; binding it to `firebase_messaging` needs a Firebase project and
   a `google-services.json`. Correctness does not depend on it — the foreground
   pull is the guarantee (§12.4).
-- **Edge Functions** (§11.3). The client calls `create-share`, `join-share` and
-  `submit-feedback`; the functions themselves are not in `supabase/`.
+- **Share and feedback endpoints** (§11.3). The client calls `create-share`,
+  `join-share` and `submit-feedback` Edge Functions, which will never exist.
+  Under the thin hybrid (`docs/backend-design.md` v2.0) share create and join
+  move to the API service's `POST /v1/shares` and `/v1/shares/join`, and
+  feedback becomes a direct insert into `feedback_tickets`. Both features fail
+  at runtime until repointed (`docs/features/MB_008-sharing`, `MB_006-feedback`).

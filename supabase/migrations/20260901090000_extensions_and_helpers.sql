@@ -18,8 +18,8 @@ create extension if not exists pgcrypto with schema extensions;
 -- ----------------------------------------------------------------------------
 -- UUIDv7 — time-ordered ids, for index locality on sync (§4.1)
 --
--- Clients normally generate their own v7 ids; this default exists for rows
--- created server-side (Edge Functions, admin tooling).
+-- Clients generate their own v7 ids. backend-design.md §5.2.1 drops this
+-- default from events.id and tags.id, so a missing id fails loudly.
 --
 -- NOTE FOR REVIEW: this is the widely-circulated community implementation.
 -- Verify the emitted version/variant nibbles against an RFC 9562 validator

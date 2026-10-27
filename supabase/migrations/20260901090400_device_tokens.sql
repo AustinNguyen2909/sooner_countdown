@@ -32,7 +32,8 @@ create index device_tokens_user_idx on public.device_tokens (user_id);
 -- ----------------------------------------------------------------------------
 -- Push fan-out trigger.
 --
--- Fires the notify-share-members Edge Function when a shared event changes.
+-- A Database Webhook calls the API service's POST /v1/webhooks/share-changed
+-- when a shared event changes (backend-design.md §12.3).
 -- The function sends a CONTENT-FREE wake signal; the device then pulls the
 -- actual data over an authenticated channel. Event titles and dates never
 -- enter Apple's or Google's infrastructure (§6.6).

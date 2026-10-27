@@ -86,7 +86,8 @@ create trigger on_auth_user_created
 -- ----------------------------------------------------------------------------
 -- subscriptions — mirror of RevenueCat entitlement state (§13.1)
 --
--- Written ONLY by the revenuecat-webhook Edge Function using the service role.
+-- Written ONLY by the API service's RevenueCat webhook, using the service role
+-- (backend-design.md §9.2).
 -- The client never writes here; it reads the RevenueCat SDK cache for UI
 -- gating and this table is what the database trusts (§11.2).
 -- ----------------------------------------------------------------------------

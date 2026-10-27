@@ -66,6 +66,15 @@
 		<string>UIInterfaceOrientationLandscapeLeft</string>
 		<string>UIInterfaceOrientationLandscapeRight</string>
 	</array>
+	<!-- AdMob application ID. The Google Mobile Ads SDK raises an
+	     uncatchable Objective-C exception from
+	     GADApplicationVerifyPublisherInitializedCorrectly the first time it is
+	     touched (including via the UMP consent flow, §13.2) when this key is
+	     absent, aborting the process before the first frame. This is Google's
+	     published *test* app ID; swap in the real one before release.
+	     https://developers.google.com/admob/ios/test-ads -->
+	<key>GADApplicationIdentifier</key>
+	<string>ca-app-pub-3940256099942544~1458002511</string>
 	<!-- App Tracking Transparency, presented only after UMP consent resolves (technical-design.md §13.2). -->
 	<key>NSUserTrackingUsageDescription</key>
 	<string>This identifier is used to show you more relevant ads. Sooner Premium removes ads entirely.</string>
